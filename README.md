@@ -1,5 +1,3 @@
-# A-Lenda-dos-Reinos-Perdidos
-
 <!doctype html>
 <html lang="pt-BR">
 <head>
